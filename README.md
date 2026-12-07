@@ -94,12 +94,6 @@ Capturas tomadas en el celular con la app corriendo:
 
 Cada ronda sigue el ciclo del manual: primero la prueba falla en rojo porque el código todavía no existe, luego se escribe lo mínimo para que pase en verde y al final se ordena sin romper nada.
 
-### Ronda 1. La API local (la cocina)
-
-**Código:** `api/server.js`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `cd app && flutter test`.
-
 ### Ronda 2. El modelo Negocio (Dart puro)
 
 **Código:** `app/pubspec.yaml`, `app/lib/dominio/negocio.dart`, `app/lib/dominio/excepciones.dart`
@@ -138,12 +132,6 @@ flutter test test/negocios_api_test.dart
 
 ![Fase 3 en verde](capturas/fases/fase_03_verde.png)
 
-### Ronda 4. Conectar app y API de verdad
-
-**Código:** `app/lib/datos/config_api.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `cd app && flutter test`.
-
 ### Ronda 5. El ViewModel y los 5 estados
 
 **Código:** `app/lib/presentacion/negocios_viewmodel.dart`
@@ -162,12 +150,6 @@ flutter test test/viewmodel_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 5 en verde](capturas/fases/fase_05_verde.png)
-
-### Ronda 6. La pantalla y la prueba final
-
-**Código:** `app/lib/presentacion/pantalla_negocios.dart`, `app/lib/main.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `cd app && flutter test`.
 
 ### Suite completa en verde
 
